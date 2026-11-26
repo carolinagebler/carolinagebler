@@ -4,6 +4,12 @@
 
 Multidisciplinary executive and technology professional working on AI model evaluation, reproducible software testing, complex workflows, and applied AI products.
 
+## Complete portfolio — software, AI evaluations and engineering
+
+**[Open the complete technical and software project catalog](SOFTWARE_PROJECTS.md)** — all identifiable public software, private product codebases, working prototypes, confidential AI evaluation engagements, financial and engineering systems, and AI/Python learning artifacts. Includes **PANDA Tower, Tikytos Adventure, Black Eagle, NEXO Corporate, NEXO Law, ForestryStock, Python LLM Evaluation Framework, G2i/BenchPress, Handshake Insight and Insight Scientific, Alignerr/ValleyFlow**, and cross-sector engineering workflows.
+
+The catalog clearly distinguishes public code, private projects, prototypes, plans and confidential engagements. Confidential source code, sensitive financial/health/legal data and client-owned task materials are not published.
+
 ## Public code
 
 - **[Python LLM Evaluation Framework](https://github.com/carolinagebler/python-llm-evaluation-framework)** — Original, testable scoring framework with Python, JSONL, unit tests, and CI.
