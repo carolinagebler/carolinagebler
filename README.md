@@ -4,6 +4,8 @@
 
 Multidisciplinary executive and technology professional working on AI model evaluation, reproducible software testing, complex workflows, and applied AI products.
 
+**[Complete AI-readable CV (27 November 2026)](Carolina_Gebler_Crovador_Complete_CV_AI_Readable_2026-11-27.md)** — complete professional chronology, AI red teaming, engineering, independent software projects and qualifications. Confidential client materials are excluded.
+
 ## Complete portfolio — software, AI evaluations and engineering
 
 **[Open the complete technical and software project catalog](SOFTWARE_PROJECTS.md)** — all identifiable public software, private product codebases, working prototypes, confidential AI evaluation engagements, financial and engineering systems, and AI/Python learning artifacts. Includes **PANDA Tower, Tikytos Adventure, Black Eagle, NEXO Corporate, NEXO Law, ForestryStock, Python LLM Evaluation Framework, G2i/BenchPress, Handshake Insight and Insight Scientific, Alignerr/ValleyFlow**, and cross-sector engineering workflows.
