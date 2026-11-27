@@ -12,7 +12,12 @@ The catalog clearly distinguishes public code, private projects, prototypes, pla
 
 ## Public code
 
+**Project registry updated 27 November 2026.** The public [complete software catalog](SOFTWARE_PROJECTS.md) documents both independent projects and professional experience, distinguishes public demos from private applications, and does not expose client-owned task materials. GitHub publication records the published description and date, not legal ownership of an idea.
+
 - **[Python LLM Evaluation Framework](https://github.com/carolinagebler/python-llm-evaluation-framework)** — Original, testable scoring framework with Python, JSONL, unit tests, and CI.
+- **[ForestryStock](https://github.com/carolinagebler/ForestryStock)** — Synthetic forest inventory and harvesting-record validation in Python with tests.
+- **[Tikytos Engine Demo](https://github.com/carolinagebler/tikytos-engine-demo)** — Standalone synthetic JavaScript demonstration of progression, inventory and mission-state mechanics; not the private complete game.
+- **[NEXO Evidence Demo](https://github.com/carolinagebler/nexo-evidence-demo)** — Standalone synthetic Python demonstration of document-metadata reconciliation and human-review flags; not the private legal application.
 - **[Company Analysis & Finance Rubric Demo](https://github.com/carolinagebler/python-llm-evaluation-framework/blob/main/examples/company_analysis_and_rubric.md)** — Fictional four-year industrial financial analysis, EBITDA normalization, FCF/leverage metrics, analytical uncertainty, and a weighted 100-point expert rubric.
 
 ## Selected engineering and AI work
