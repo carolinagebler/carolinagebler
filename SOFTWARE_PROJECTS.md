@@ -1,7 +1,11 @@
 # Complete Software and Technical Project Portfolio
-**Carolina Gebler Crovador | Updated 26 November 2026**
+**Carolina Gebler Crovador | Updated 27 November 2026**
 
 This catalog includes my identifiable software products, public code, private prototypes, technical methods and AI benchmark work. It distinguishes working code, concepts, training exercises and confidential client assignments. Private code and client deliverables are not publicly accessible.
+
+> **Dated public project record — 27 November 2026.** This page records the author's public descriptions of independent products, demos, technical workstreams and professional experience as of this date. The public GitHub commit history provides a dateable record of publication; it does not, by itself, establish legal ownership, inventorship, exclusivity or priority. No client-owned code, confidential benchmark instructions, hidden tests, internal solutions, credentials or unpublished commercial information are being released by this catalog.
+
+**Public code vs. private work:** The independently publishable source is linked below; a private product may have a separately created, synthetic public demo. Describing professional client work is not a claim to own or publicly release the client's task materials.
 
 ## 1. Public open-source software
 
@@ -17,6 +21,18 @@ Self-contained, criterion-based LLM output evaluation with JSONL input, per-crit
 
 CLI for simulated eucalyptus inventory records. Loads/validates stand and harvest-event CSVs; reports compartment and region summaries, executed harvest areas and event counts. Includes Python tests, synthetic fixtures and JSON output. **Limit:** physical timber volumes and boundary material reconciliation are planned but not implemented in this public version.
 
+### Tikytos Adventure — Engine demonstration
+**Status:** Public, standalone JavaScript reference demo  
+**Repository:** https://github.com/carolinagebler/tikytos-engine-demo
+
+A compact, independently authored demonstration of selected progression, inventory and mission-state mechanics, with synthetic inputs and automated tests. It is not the full private multiplayer/PWA/mobile game, and contains no private assets, music, server configurations or original client data.
+
+### NEXO Corporate — Evidence reconciliation demonstration
+**Status:** Public, standalone Python reference demo  
+**Repository:** https://github.com/carolinagebler/nexo-evidence-demo
+
+A synthetic evidence-metadata reconciliation demonstration with dated events, document references, human-review flags and unit tests. It is not the private NEXO application, a deployed legal service or an integration with real courts, and contains no actual legal documents.
+
 ## 2. Original private software products and applications
 
 ### PANDA Tower
@@ -29,7 +45,7 @@ Mobile decision-support product combining user-reported conditions, contextual i
 **Stack:** JavaScript, browser/PWA, PeerJS/WebRTC, Capacitor.  
 **Status:** Private game-development packages, with v0.3–v0.6 builds.
 
-Original multiplayer adventure with nine sequential levels across three environments, shared inventories, mission pickups, upgrades, a boss encounter and player/AI companion roles. Includes desktop controls, mobile virtual joystick and action buttons, Portuguese/English language switcher, responsive landscape orientation, service worker/PWA support and Android/iOS build scripts. Local artifacts include desktop/web and mobile releases plus testing scripts. No app-store launch is asserted. Third-party media and networking configurations require audit before publication.
+Original multiplayer adventure with nine sequential levels across three environments, shared inventories, mission pickups, upgrades, a boss encounter and player/AI companion roles. Includes desktop controls, mobile virtual joystick and action buttons, Portuguese/English language switcher, responsive landscape orientation, service worker/PWA support and Android/iOS build scripts. Local artifacts include desktop/web and mobile releases plus testing scripts. No app-store launch is asserted. Third-party media and networking configurations require audit before publication. A deliberately separate, synthetic [public engine demonstration](https://github.com/carolinagebler/tikytos-engine-demo) is available; the private game source is not publicly released.
 
 ### Black Eagle
 **Stack:** Python, HTML, JavaScript and structured financial records.  
@@ -41,7 +57,7 @@ Local dashboard and data/reconciliation workflows, including financial document 
 **Stack:** Interactive JavaScript/HTML/CSS prototype; Python exploratory tooling and tests.  
 **Status:** Prototype and implementation design, not a production legal service.
 
-A corporate legal monitoring and decision-support concept. The local project contains an interactive browser demo with fictional records, API outline, Python readiness/import/reconciliation utilities, tests, user-experience previews, architecture, security and integration specifications. It explores evidence provenance, case identifiers, human review, approvals, entity separation and financial/legal exposure. **Limits:** no verified live court integration, production tenant isolation, deployed AI backend or legal-advice function. Prototype data are fictitious; private feedback and any real documents remain excluded.
+A corporate legal monitoring and decision-support concept. The local project contains an interactive browser demo with fictional records, API outline, Python readiness/import/reconciliation utilities, tests, user-experience previews, architecture, security and integration specifications. It explores evidence provenance, case identifiers, human review, approvals, entity separation and financial/legal exposure. **Limits:** no verified live court integration, production tenant isolation, deployed AI backend or legal-advice function. Prototype data are fictitious; private feedback and any real documents remain excluded. A deliberately separate [public evidence-reconciliation demonstration](https://github.com/carolinagebler/nexo-evidence-demo) is available; it does not expose the private application.
 
 ### NEXO Law
 **Status:** Future product variant, planning only.
@@ -106,6 +122,14 @@ Coursework and exercises in a local archive span statistical modeling, regressio
 ## 6. Methods and tools
 
 Python, TypeScript, JavaScript; Git and GitHub; Linux CLI; JSON and JSONL; testing and CI workflows; Docker-based benchmark environments; React Native, Expo, browser/PWA development; deterministic validation, rubrics, evidence provenance, numerical modeling and domain-driven evaluation; ArcGIS and QGIS.
+
+## Public record of independent products and client-work boundaries — 27 November 2026
+
+The independently developed products covered by this record are PANDA Tower, Tikytos Adventure, Black Eagle, NEXO Corporate and the planned NEXO Law variant, alongside original public educational/demo projects such as ForestryStock, Python LLM Evaluation Framework, the Tikytos engine demonstration and the NEXO evidence demonstration. Each is described above with its actual implementation and release status. A product description is not a representation that source code is public, deployed, independently certified or commercially launched.
+
+BenchPress/G2i, Handshake/Insight, Alignerr and Terminal-Bench engagements are listed **only as experience domains**, not as public releases or assertions of ownership of employer/client problems, task prompts, hidden verification logic, reference patches, run artifacts or solutions. Independent domain knowledge can be demonstrated using newly written synthetic examples, but not by uploading confidential task packs or changing a private repository's visibility.
+
+This record is a public snapshot of the author's stated projects and does not constitute patent filing, copyright registration, employment-contract clearance or legal ownership adjudication. Publishing details of a genuinely novel invention may affect trade-secret or patent options; sensitive implementation details remain private.
 
 ## Publication and confidentiality policy
 
